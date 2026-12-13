@@ -1,5 +1,5 @@
 # MusicBee Linux Ultimate Setup Guide by COLVDV
-  A definitive guide to setting up MusicBee on Linux under Wine, including remote library sync using Syncthing. Open an issue if any questions and I can make clerical edits where needed.
+  A definitive guide to setting up MusicBee on Linux under Wine, including remote library sync using Syncthing. Open an issue per question.
 
 ## Steps:
   ### 1. Install Wine & Winetricks
@@ -24,7 +24,7 @@
   #### A. Download [bass_aac24.zip](https://github.com/colvdv/MusicBee-Linux-Ultimate-Setup/blob/main/bass_aac24.zip) and [Nero Codecs](https://www.free-codecs.com/nero_aac_codec_download.htm) for .m4a & .aac support.
   #### B. Extract archive and put bass_aac.dll in MusicBee install directory (example: `~/.wine/drive_c/Program Files (x86)/MusicBee`). Extract the Nero Codecs and move the .exe files that are located in the win32 folder to your MusicBee Codecs folder (example: `~/.wine/drive_c/Program Files (x86)/MusicBee/Codec`).
   ### 7. Add & Configure MPRIS for Linux Media Playback Reporting & Playback Controls Support
-  #### A. Download the latest release (.zip) of [mprisbee-bridge](https://github.com/Kyletsit/mprisbee-bridge/releases) <i>(0.3)</i> and [mb_MPRISBee](https://github.com/Kyletsit/mb_MPRISBee/releases) <i>(0.2)</i>.
+  #### A. Download the latest release (.zip) of [mprisbee-bridge](https://github.com/Kyletsit/mprisbee-bridge/releases) <i>(0.3)</i> and [mb_MPRISBee](https://github.com/UrbanCMC/mb_MPRISBee/releases) <i>(0.2)</i>.
   #### B. Extract the archives;
   ##### a. Move the contents of the `mb_MPRISBee` folder to your MusicBee Plugins folder (example: `~/.wine/drive_c/Program Files (x86)/MusicBee/Plugins`).
   ##### b. Move `mprisbee-bridge` to your MusicBee install directory (example: `~/.wine/drive_c/Program Files (x86)/MusicBee`).
